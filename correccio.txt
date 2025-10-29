@@ -1,0 +1,18 @@
+Exercici 1. 1,75/2
+  S'havien de mostrar els últims 5 volus, no els múltiples de 4. 
+
+Exercici 2. 2/2
+  Vigila perquè tens una "," per allà despenjada dins de la llista de noms.
+  
+Exercici 3. 1.5/2
+La clau "curs" havia de contenir un string, no una llista.
+La nota mitjana havia de ser 7.5, no 7.6
+  
+Exercici 4. 2/2
+
+Jupyter: 1/1
+
+Github: 1/1
+Vigila perquè afegeixes molts arxius a la carpeta que no sé que són. Només vull que deixis la entrega final.
+  
+Nota final: 9.25/10
